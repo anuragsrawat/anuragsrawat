@@ -9,7 +9,9 @@
 <h1 align="center">Hi, I'm Anurag Rawat 👋</h1>
 
 <p align="center">
-  Building AI-powered tools & full-stack projects — one commit at a time.
+  Applied AI Engineer · Python · FastAPI · LangGraph · Gemini<br />
+  UPES graduate building multilingual voice agents, retrieval systems and production APIs.<br />
+  Available immediately for full-time AI engineering roles in India.
 </p>
 
 <p align="center">
@@ -19,15 +21,22 @@
 
 ---
 
-### 🚀 Pinned Projects
+### 🚀 Selected AI and software projects
 
 | Project | Description |
 |---|---|
+| [DawaiDost](https://dawaidost-roan.vercel.app/) | Voice agent supporting nine Indian languages. Task success improved from 59% to 74% across 27 simulated calls. |
 | [CoPaint AI](https://copaint-ai.vercel.app/) ↗ Live | AI-assisted collaborative canvas — draw by hand, by typed command, or by voice, with a multi-agent (LangGraph) pipeline planning and generating scenes |
 | [ai-email-agent](https://github.com/anuragsrawat/ai-email-agent) | AI agent that categorizes, prioritizes, summarizes & queries emails using an LLM (FastAPI + Gemini) |
+| [ATS Checker Pro](https://atscheckerpro.com/) | Paid résumé scanner with 30+ checks, a PDF builder and Razorpay integration. |
+| [AI Skin Specialist](https://huggingface.co/spaces/ANURAGRAWAT07/ai-skin-specialist) | Multimodal prototype with voice, image and video input and spoken responses. |
 | [insureAI](https://github.com/anuragsrawat/insureAI) | Predicts insurance charges from age, BMI, smoking status & region using ML (Linear Regression, Ridge, XGBoost) with a Streamlit frontend |
 | [smart-attendance-management](https://github.com/anuragsrawat/smart-attendance-management) | Geolocation + pattern-based attendance system — teachers generate a pattern, students replicate & share location |
 | [chat-sphere](https://github.com/anuragsrawat/chat-sphere) | Real-time chat application |
+
+### Production experience
+
+As a Software Engineer Intern at Samplify (March–September 2026), I built Node.js and MySQL APIs and reduced the time to export 35,000 records from about 40 seconds to 13 seconds.
 
 ---
 
